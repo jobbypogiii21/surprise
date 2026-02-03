@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6dede;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  text-align: center;
+  background: #f7eaea;
+  padding: 40px 30px 50px;
+  border-radius: 16px;
+  width: 90vw;
+  max-width: 800px;
+  position: relative;
+}
+
+.art {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #8b0000;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.buttons {
+  position: relative;
+  height: 80px;
+}
+
+#yesBtn {
+  background: #2ecc71;
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: absolute;
+  left: 40px;
+  top: 20px;
+  z-index: 2;
+}
+
+#noBtn {
+  background: #c0392b;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 22px;
+  transition: all 0.2s ease;
+  z-index: 1;
+}
+
+.final {
+  font-size: 28px;
+  color: #b0004f;
+  margin-top: 20px;
+}
+
+.art {
+  width: 60vw;   /* make gif responsive and larger */
+  height: auto;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .card {
+    width: 95vw;
+    padding: 30px 20px 40px;
+    border-radius: 12px;
+  }
+  
+  .art {
+    width: 80vw;
+    max-width: 350px;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+  
+  .buttons {
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+  
+  #yesBtn, #noBtn {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    width: 80%;
+    max-width: 250px;
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+  
+  .final {
+    font-size: 22px;
+  }
+}
